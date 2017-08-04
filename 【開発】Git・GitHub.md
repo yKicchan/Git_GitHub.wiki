@@ -46,7 +46,7 @@ close #0 リクエスト先を正しく修正しました
 ### 1. fetch + pull
 ```
 $ git pull upstream master
-upstream/develop(master) -> master
+upstream/master -> master
 ```
 ### 2. checkout
 ```
@@ -59,11 +59,7 @@ issues/0 -> origin
 ```
 ### 4. pull request
 ```
-origin/issues/0 -> upstream/develop
-```
-### 5. リリース
-```
-upstream/develop -> upstream/master
+origin/issues/0 -> upstream/master
 ```
 
 ### upstream/master
@@ -72,12 +68,6 @@ upstream/develop -> upstream/master
 - ここにはpush厳禁、fetch・pull専用です
 - upstream/developからここへのマージ作業はどうしましょうかねpullreq出せるのかな
 - 暫定でローカルのmasterブランチはこのリモートブランチを追跡するようにします(developの方がいいかも？)
-
-### upstream/develop
-- 本番移行直前のリモートブランチです
-- ここもpush禁止でマージ作業にはプルリクエストを使います
-- 基本的にフォークリポジトリからここにプルリクエストを出すようにします
-- 本番前に一旦ここにマージして、問題がないかをテストします
 
 ### origin
 - フォークしたリモートリポジトリです
